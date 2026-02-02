@@ -69,7 +69,7 @@ export default function Products() {
 
   // Filter and sort products
   const filteredAndSortedProducts = useMemo(() => {
-    let filtered = allProducts.filter(item =>
+    const filtered = allProducts.filter(item =>
       item.product.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
       item.vendorName.toLowerCase().includes(searchTerm.toLowerCase())
     );

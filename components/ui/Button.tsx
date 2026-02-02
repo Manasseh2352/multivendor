@@ -16,9 +16,9 @@ export default function Button({
   const baseClasses = 'font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2';
 
   const variantClasses = {
-    primary: 'bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500',
-    secondary: 'bg-secondary text-white hover:bg-tertiary focus:ring-gray-500',
-    outline: 'border border-gray-300 text-primary hover:bg-secondary focus:ring-blue-500'
+    primary: 'bg-primary text-primary-foreground hover:opacity-90 focus:ring-ring',
+    secondary: 'bg-secondary text-secondary-foreground hover:bg-muted focus:ring-ring',
+    outline: 'border border-border text-foreground hover:bg-accent focus:ring-ring'
   };
 
   const sizeClasses = {
