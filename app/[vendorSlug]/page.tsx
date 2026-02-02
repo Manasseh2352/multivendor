@@ -4,7 +4,6 @@ import { headers } from 'next/headers';
 import Nav from "@/components/Nav";
 import ProductCard from "@/components/ui/ProductCard";
 import Button from "@/components/ui/Button";
-import Loading from "@/components/ui/Loading";
 import Image from 'next/image';
 import { mockVendors } from "@/app/api/vendors/data";
 
@@ -104,7 +103,7 @@ export default async function VendorPage({ params }: VendorPageProps) {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-background">
       <Nav />
 
       <div className="pt-20 pb-12">
@@ -152,8 +151,8 @@ export default async function VendorPage({ params }: VendorPageProps) {
         {/* Products Section */}
         <div className="container mx-auto px-4 py-16">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Products</h2>
-            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-foreground">Our Products</h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
               Discover our curated collection of high-quality products
             </p>
           </div>
@@ -177,8 +176,8 @@ export default async function VendorPage({ params }: VendorPageProps) {
             <div className="text-center py-16">
               <div className="max-w-md mx-auto">
                 <div className="text-6xl mb-4">📦</div>
-                <h3 className="text-2xl font-bold text-gray-800 mb-2">No Products Yet</h3>
-                <p className="text-gray-600 mb-6">
+                <h3 className="text-2xl font-bold text-foreground mb-2">No Products Yet</h3>
+                <p className="text-muted-foreground mb-6">
                   This vendor is currently updating their product catalog. Check back soon!
                 </p>
                 <Button variant="outline">

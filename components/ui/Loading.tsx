@@ -17,8 +17,8 @@ export default function Loading({
 
   return (
     <div className={`flex flex-col items-center justify-center p-8 ${className}`}>
-      <div className={`${sizeClasses[size]} border-4 border-blue-200 border-t-blue-600 rounded-full animate-spin mb-4`}></div>
-      {text && <p className="text-gray-600 text-center">{text}</p>}
+      <div className={`${sizeClasses[size]} border-4 border-muted border-t-primary rounded-full animate-spin mb-4`}></div>
+      {text && <p className="text-muted-foreground text-center">{text}</p>}
     </div>
   );
 }

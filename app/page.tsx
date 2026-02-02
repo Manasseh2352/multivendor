@@ -1,17 +1,5 @@
 import Nav from "@/components/Nav";
 import Products from "@/components/Products";
-import Button from "@/components/ui/Button";
-import Link from "next/link";
-
-interface Vendor {
-  id: string;
-  name: string;
-  slug: string;
-  description: string;
-  category: string;
-  rating: number;
-  totalProducts: number;
-}
 
 
 

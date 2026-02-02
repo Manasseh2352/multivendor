@@ -26,7 +26,7 @@ export default function ProductFilters({
   filteredCount
 }: ProductFiltersProps) {
   return (
-    <div className="mb-6 bg-gray-50 p-4 rounded-lg">
+    <div className="mb-6 bg-muted p-4 rounded-lg">
       <div className="flex flex-col md:flex-row gap-4 items-center">
         {/* Search */}
         <div className="flex-1">
@@ -39,7 +39,7 @@ export default function ProductFilters({
 
         {/* Sort */}
         <div className="flex items-center gap-2">
-          <label className="text-sm font-medium text-gray-700">Sort by:</label>
+          <label className="text-sm font-medium text-foreground">Sort by:</label>
           <Select
             value={sortBy}
             onChange={(e) => onSortChange(e.target.value as SortOption)}
@@ -61,7 +61,7 @@ export default function ProductFilters({
       </div>
 
       {/* Results count */}
-      <div className="mt-4 text-sm text-gray-600">
+      <div className="mt-4 text-sm text-muted-foreground">
         Showing {filteredCount} of {totalResults} products
         {searchTerm && ` for "${searchTerm}"`}
       </div>
